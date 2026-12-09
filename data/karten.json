@@ -30,15 +30,15 @@
    "ort": "Oberstdorf",
    "werte": [
     2224.0,
-    13.0,
-    7.0,
-    1400.0,
+    12.9,
+    6.0,
+    1396.0,
     7.5
    ],
    "highlight": "Höchstes Skigebiet im Allgäu: Die Nebelhornbahn fährt in drei Sektionen bis auf 2.224 m, mit Rundumblick über die Allgäuer Alpen.",
    "lat": 47.4133,
    "lon": 10.31834,
-   "tal": 824,
+   "tal": 828,
    "gipfel": 2224,
    "gelaende": [
     765,
@@ -96,17 +96,17 @@
    "name": "Fellhorn / Kanzelwand",
    "ort": "Oberstdorf",
    "werte": [
-    1970.0,
+    1967.0,
     36.0,
-    14.0,
-    1050.0,
+    12.0,
+    1047.0,
     5.7
    ],
    "highlight": "Grenzenlos Skifahren: Das Gebiet verbindet Oberstdorf mit dem Kleinwalsertal, auf Skiern geht es von Deutschland nach Österreich.",
    "lat": 47.34514,
    "lon": 10.22206,
    "tal": 920,
-   "gipfel": 1970,
+   "gipfel": 1967,
    "gelaende": [
     843,
     2276
@@ -198,17 +198,17 @@
    "name": "Söllereck",
    "ort": "Oberstdorf",
    "werte": [
-    1440.0,
+    1450.0,
     14.0,
     8.0,
-    620.0,
+    630.0,
     3.5
    ],
    "highlight": "Familienberg direkt bei Oberstdorf mit sonnigen, breiten Hängen und Blick ins Oberstdorfer Tal.",
    "lat": 47.39013,
    "lon": 10.24614,
    "tal": 820,
-   "gipfel": 1440,
+   "gipfel": 1450,
    "gelaende": [
     789,
     1706
@@ -286,15 +286,15 @@
    "ort": "Hirschegg",
    "werte": [
     2030.0,
-    24.0,
-    5.0,
-    790.0,
+    25.0,
+    4.0,
+    760.0,
     5.0
    ],
    "highlight": "Unter der markanten Felsmauer des Hohen Ifen liegen schneesichere Hänge am Rand des Gottesackerplateaus.",
    "lat": 47.35148,
    "lon": 10.12577,
-   "tal": 1240,
+   "tal": 1270,
    "gipfel": 2030,
    "gelaende": [
     1151,
@@ -337,17 +337,17 @@
    "name": "Walmendingerhorn",
    "ort": "Mittelberg",
    "werte": [
-    1940.0,
-    14.0,
-    7.0,
-    780.0,
+    1946.0,
+    15.0,
+    5.0,
+    730.0,
     4.0
    ],
    "highlight": "Die Seilbahn fährt ab Mittelberg. Oben warten steile Hänge und Freeride-Klassiker über dem Kleinwalsertal.",
    "lat": 47.32252,
    "lon": 10.13337,
-   "tal": 1160,
-   "gipfel": 1940,
+   "tal": 1216,
+   "gipfel": 1946,
    "gelaende": [
     1112,
     1981
@@ -402,10 +402,10 @@
    "gruppe": "B",
    "gruppenname": "Kleinwalsertal & Hörner",
    "name": "Heuberg",
-   "ort": "Riezlern",
+   "ort": "Hirschegg",
    "werte": [
     1480.0,
-    18.0,
+    20.0,
     8.0,
     410.0,
     2.0
@@ -476,17 +476,17 @@
    "name": "Hörnerbahn",
    "ort": "Bolsterlang",
    "werte": [
-    1660.0,
-    18.0,
-    6.0,
-    770.0,
+    1665.0,
+    17.0,
+    5.0,
+    771.0,
     6.0
    ],
    "highlight": "Panorama-Pisten auf den Allgäuer Hörnern hoch über Bolsterlang, mit weitem Blick ins Illertal.",
    "lat": 47.46246,
    "lon": 10.21607,
-   "tal": 890,
-   "gipfel": 1660,
+   "tal": 894,
+   "gipfel": 1665,
    "gelaende": [
     841,
     1670
@@ -538,17 +538,17 @@
    "name": "Grasgehren",
    "ort": "Obermaiselstein",
    "werte": [
-    1670.0,
+    1655.0,
     11.0,
     5.0,
-    240.0,
+    217.0,
     3.0
    ],
    "highlight": "Am Riedbergpass, dem höchsten Straßenpass Deutschlands: ein Gebiet, das oft lange Schnee hat.",
    "lat": 47.44429,
    "lon": 10.17424,
-   "tal": 1430,
-   "gipfel": 1670,
+   "tal": 1438,
+   "gipfel": 1655,
    "gelaende": [
     1243,
     1784
@@ -590,17 +590,17 @@
    "name": "Balderschwang",
    "ort": "Balderschwang",
    "werte": [
-    1480.0,
-    40.0,
-    11.0,
-    460.0,
-    5.0
+    1500.0,
+    41.0,
+    12.0,
+    500.0,
+    4.5
    ],
    "highlight": "„Bayerisch Sibirien“: Balderschwang gilt als eines der schneereichsten Hochtäler Deutschlands.",
    "lat": 47.45343,
    "lon": 10.11857,
-   "tal": 1020,
-   "gipfel": 1480,
+   "tal": 1000,
+   "gipfel": 1500,
    "gelaende": [
     987,
     1667
@@ -679,17 +679,17 @@
    "name": "Imberg",
    "ort": "Steibis",
    "werte": [
-    1340.0,
-    18.0,
+    1338.0,
+    17.6,
     12.0,
-    480.0,
-    2.5
+    479.0,
+    3.0
    ],
    "highlight": "Die Imbergbahn führt von Steibis zu Pisten mit Fernblick über das Westallgäu bis zum Bodensee.",
    "lat": 47.51626,
    "lon": 10.01262,
-   "tal": 860,
-   "gipfel": 1340,
+   "tal": 859,
+   "gipfel": 1338,
    "gelaende": [
     637,
     1388
@@ -784,13 +784,13 @@
     1708.0,
     0.0,
     1.0,
-    850.0,
-    3.0
+    852.0,
+    6.0
    ],
    "highlight": "Die Hochgratbahn fährt bis knapp unter den höchsten Gipfel der Nagelfluhkette. Präpariert wird nicht: rund 15 km Skirouten für Könner.",
    "lat": 47.50053,
    "lon": 10.06537,
-   "tal": 858,
+   "tal": 856,
    "gipfel": 1708,
    "gelaende": [
     815,
@@ -819,13 +819,13 @@
     1170.0,
     18.0,
     8.0,
-    420.0,
+    425.0,
     2.5
    ],
    "highlight": "Familienfreundliches Gebiet bei Oberstaufen mit Kinderland und gemütlichen Hüttenabfahrten.",
    "lat": 47.54221,
    "lon": 10.06881,
-   "tal": 750,
+   "tal": 745,
    "gipfel": 1170,
    "gelaende": [
     734,
@@ -883,17 +883,17 @@
    "name": "Buchenberg",
    "ort": "Halblech",
    "werte": [
-    1129.0,
-    4.0,
-    3.0,
-    320.0,
+    1141.0,
+    5.0,
+    1.0,
+    341.0,
     2.0
    ],
    "highlight": "Kleines Familienskigebiet bei Buching im Ostallgäu mit Sessellift und rund 2,5 km langer beleuchteter Rodelbahn.",
    "lat": 47.61014,
    "lon": 10.81145,
-   "tal": 809,
-   "gipfel": 1129,
+   "tal": 800,
+   "gipfel": 1141,
    "gelaende": [
     790,
     1152
@@ -920,17 +920,17 @@
    "name": "Oberjoch",
    "ort": "Bad Hindelang",
    "werte": [
-    1560.0,
-    25.0,
-    8.0,
-    440.0,
+    1559.0,
+    32.0,
+    5.0,
+    429.0,
     3.5
    ],
    "highlight": "Hoch am Jochpass: Oberjoch zählt zu den höchstgelegenen Bergdörfern Deutschlands und ist sehr schneesicher.",
    "lat": 47.51167,
    "lon": 10.41727,
-   "tal": 1120,
-   "gipfel": 1560,
+   "tal": 1130,
+   "gipfel": 1559,
    "gelaende": [
     828,
     1901
@@ -980,17 +980,17 @@
     1320.0,
     9.5,
     4.0,
-    340.0,
+    341.0,
     2.0
    ],
-   "highlight": "Familienlifte am Fuß des Grünten bei Kranzegg. Gefahren wird bei Naturschnee mit Blick ins Illertal.",
-   "lat": 47.57834,
-   "lon": 10.33214,
-   "tal": 980,
+   "highlight": "Familienlifte am Fuß des Grünten bei Kranzegg: Adelharz- und Breitensteinlifte mit Blick ins Illertal.",
+   "lat": 47.57951,
+   "lon": 10.33838,
+   "tal": 979,
    "gipfel": 1320,
    "gelaende": [
-    836,
-    1443
+    837,
+    1349
    ],
    "lifte": [
     {
@@ -1012,16 +1012,10 @@
      "name": "Breitensteinlift 2",
      "typ": "Schlepplift",
      "stillgelegt": false
-    },
-    {
-     "name": "Übungslift",
-     "typ": "Schlepplift",
-     "stillgelegt": false
     }
    ],
    "pisten_osm": {
-    "leicht": 8.6,
-    "mittel": 1.8
+    "leicht": 7.7
    },
    "bild": "karten/D3.webp",
    "modell": "modelle/D3.glb"
@@ -1033,17 +1027,17 @@
    "name": "Ellegglifte",
    "ort": "Oy-Mittelberg",
    "werte": [
-    1000.0,
+    999.0,
     1.1,
     2.0,
-    60.0,
+    62.0,
     0.6
    ],
    "highlight": "Kleines Familienskigebiet an der Ellegg bei Oy-Mittelberg mit leichten Hängen und Rodelhügel.",
    "lat": 47.63065,
    "lon": 10.44276,
-   "tal": 940,
-   "gipfel": 1000,
+   "tal": 937,
+   "gipfel": 999,
    "gelaende": [
     875,
     1072
@@ -1073,17 +1067,17 @@
    "name": "Alpspitze",
    "ort": "Nesselwang",
    "werte": [
-    1450.0,
-    10.0,
+    1463.0,
     8.0,
-    550.0,
+    5.0,
+    563.0,
     4.0
    ],
    "highlight": "Aussichtsreicher Hausberg von Nesselwang mit Kombibahn und Blick weit ins Alpenvorland.",
    "lat": 47.60796,
    "lon": 10.50027,
    "tal": 900,
-   "gipfel": 1450,
+   "gipfel": 1463,
    "gelaende": [
     859,
     1570
@@ -1143,13 +1137,13 @@
     875.0,
     1.3,
     3.0,
-    120.0,
+    135.0,
     0.5
    ],
    "highlight": "Dorflifte am Oberberg bei Weiler im Westallgäu: kurze Wege, sanfte Hänge, ideal für Kinder.",
    "lat": 47.58045,
    "lon": 9.94175,
-   "tal": 755,
+   "tal": 740,
    "gipfel": 875,
    "gelaende": [
     687,
@@ -1180,17 +1174,17 @@
    "name": "Skizentrum Steinach",
    "ort": "Pfronten",
    "werte": [
-    1271.0,
-    6.0,
-    6.0,
-    410.0,
+    1232.0,
+    3.4,
+    5.0,
+    382.0,
     1.5
    ],
    "highlight": "Familienfreundliches Skizentrum am Ortsrand von Pfronten mit einer der längsten Flutlichtpisten im Allgäu.",
    "lat": 47.56078,
    "lon": 10.56158,
-   "tal": 861,
-   "gipfel": 1271,
+   "tal": 850,
+   "gipfel": 1232,
    "gelaende": [
     837,
     1834
@@ -1247,17 +1241,17 @@
    "name": "Tegelberg",
    "ort": "Schwangau",
    "werte": [
-    1720.0,
-    6.0,
-    4.0,
-    910.0,
+    1730.0,
+    1.9,
+    5.0,
+    900.0,
     4.2
    ],
    "highlight": "Die Tegelbergbahn startet in Sichtweite von Schloss Neuschwanstein. Der Berg ist auch ein Hotspot für Gleitschirmflieger.",
    "lat": 47.56574,
    "lon": 10.76959,
-   "tal": 810,
-   "gipfel": 1720,
+   "tal": 830,
+   "gipfel": 1730,
    "gelaende": [
     786,
     1867
@@ -1304,21 +1298,21 @@
   {
    "id": "F1",
    "gruppe": "F",
-   "gruppenname": "Tannheimer Tal & Jungholz",
+   "gruppenname": "Tannheimer Tal & Unterjoch",
    "name": "Neunerköpfle",
    "ort": "Tannheim",
    "werte": [
-    1800.0,
-    10.0,
+    1820.0,
+    8.5,
     6.0,
-    700.0,
+    710.0,
     3.5
    ],
    "highlight": "Hoch über Tannheim, im Tannheimer Tal, das sich als „schönstes Hochtal Europas“ bezeichnet.",
    "lat": 47.48978,
    "lon": 10.53623,
-   "tal": 1100,
-   "gipfel": 1800,
+   "tal": 1110,
+   "gipfel": 1820,
    "gelaende": [
     1091,
     1877
@@ -1367,21 +1361,21 @@
   {
    "id": "F2",
    "gruppe": "F",
-   "gruppenname": "Tannheimer Tal & Jungholz",
+   "gruppenname": "Tannheimer Tal & Unterjoch",
    "name": "Füssener Jöchle",
    "ort": "Grän",
    "werte": [
-    1850.0,
+    1821.0,
     9.0,
     5.0,
-    700.0,
+    671.0,
     4.0
    ],
    "highlight": "Gondel aus Grän zu breiten, sonnigen Pisten mit Blick auf die Tannheimer Berge.",
    "lat": 47.50813,
    "lon": 10.57932,
    "tal": 1150,
-   "gipfel": 1850,
+   "gipfel": 1821,
    "gelaende": [
     1104,
     2049
@@ -1424,21 +1418,21 @@
   {
    "id": "F3",
    "gruppe": "F",
-   "gruppenname": "Tannheimer Tal & Jungholz",
+   "gruppenname": "Tannheimer Tal & Unterjoch",
    "name": "Schattwald-Zöblen",
    "ort": "Zöblen",
    "werte": [
-    1570.0,
-    15.0,
+    1565.0,
+    8.2,
     4.0,
-    500.0,
+    475.0,
     1.5
    ],
    "highlight": "Am Fuß von Wannenjoch und Rohnenspitze: ruhige Pisten am Talschluss des Tannheimer Tals.",
    "lat": 47.50486,
    "lon": 10.46023,
-   "tal": 1070,
-   "gipfel": 1570,
+   "tal": 1090,
+   "gipfel": 1565,
    "gelaende": [
     1054,
     1977
@@ -1476,109 +1470,26 @@
   {
    "id": "F4",
    "gruppe": "F",
-   "gruppenname": "Tannheimer Tal & Jungholz",
-   "name": "Sorgschrofen",
-   "ort": "Jungholz",
-   "werte": [
-    1400.0,
-    12.0,
-    7.0,
-    340.0,
-    3.0
-   ],
-   "highlight": "Jungholz ist eine österreichische Enklave, die nur über Deutschland erreichbar ist. Mit Österreich verbindet sie nur der Gipfel des Sorgschrofens.",
-   "lat": 47.56618,
-   "lon": 10.45359,
-   "tal": 1060,
-   "gipfel": 1400,
-   "gelaende": [
-    979,
-    1622
-   ],
-   "lifte": [
-    {
-     "name": "Förderband",
-     "typ": "Förderband",
-     "stillgelegt": true
-    },
-    {
-     "name": "Förderband",
-     "typ": "Förderband",
-     "stillgelegt": true
-    },
-    {
-     "name": "Schwandlift",
-     "typ": "Schlepplift",
-     "stillgelegt": true
-    },
-    {
-     "name": "Sorgschrofenlift I",
-     "typ": "Schlepplift",
-     "stillgelegt": true
-    },
-    {
-     "name": "Sorgschrofenlift II",
-     "typ": "Schlepplift",
-     "stillgelegt": true
-    },
-    {
-     "name": "Steineberglift",
-     "typ": "Schlepplift",
-     "stillgelegt": true
-    },
-    {
-     "name": "Adlersesselbahn",
-     "typ": "Sessellift",
-     "stillgelegt": true
-    },
-    {
-     "name": "Bischlagsesselbahn",
-     "typ": "Sessellift",
-     "stillgelegt": true
-    }
-   ],
-   "pisten_osm": {
-    "Skiroute": 1.1,
-    "leicht": 5.4,
-    "mittel": 1.9,
-    "schwer": 0.2
-   },
-   "bild": "karten/F4.webp",
-   "modell": "modelle/F4.glb"
-  },
-  {
-   "id": "G1",
-   "gruppe": "G",
-   "gruppenname": "Weitere Allgäuer Gebiete",
-   "name": "Unterjoch",
+   "gruppenname": "Tannheimer Tal & Unterjoch",
+   "name": "Sonnenhanglifte",
    "ort": "Unterjoch",
    "werte": [
-    1370.0,
-    10.0,
-    6.0,
-    330.0,
-    2.5
+    1167.0,
+    2.0,
+    2.0,
+    115.0,
+    1.1
    ],
-   "highlight": "Ruhiges Bergdorf an der Grenze zu Tirol, ideal zum Skifahrenlernen.",
-   "lat": 47.53414,
-   "lon": 10.4158,
-   "tal": 1040,
-   "gipfel": 1370,
+   "highlight": "Kleines Familienskigebiet am sonnigen Südhang von Unterjoch – ideal für die ersten Schwünge.",
+   "lat": 47.5371,
+   "lon": 10.42794,
+   "tal": 1052,
+   "gipfel": 1167,
    "gelaende": [
-    1001,
-    1626
+    1024,
+    1236
    ],
    "lifte": [
-    {
-     "name": "Großer Spieserlift",
-     "typ": "Schlepplift",
-     "stillgelegt": false
-    },
-    {
-     "name": "Kleiner Spieserlift",
-     "typ": "Schlepplift",
-     "stillgelegt": false
-    },
     {
      "name": "Sonnenhanglift",
      "typ": "Schlepplift",
@@ -1591,8 +1502,49 @@
     }
    ],
    "pisten_osm": {
-    "leicht": 3.8,
-    "mittel": 3.3
+    "leicht": 1.8,
+    "mittel": 1.1
+   },
+   "bild": "karten/F4.webp",
+   "modell": "modelle/F4.glb"
+  },
+  {
+   "id": "G1",
+   "gruppe": "G",
+   "gruppenname": "Weitere Allgäuer Gebiete",
+   "name": "Spieserlifte",
+   "ort": "Unterjoch",
+   "werte": [
+    1350.0,
+    7.3,
+    3.0,
+    295.0,
+    2.5
+   ],
+   "highlight": "Die Spieserlifte am Nordhang des Spiesers bei Unterjoch: ruhiges Bergdorf an der Grenze zu Tirol.",
+   "lat": 47.53303,
+   "lon": 10.40614,
+   "tal": 1055,
+   "gipfel": 1350,
+   "gelaende": [
+    1037,
+    1568
+   ],
+   "lifte": [
+    {
+     "name": "Großer Spieserlift",
+     "typ": "Schlepplift",
+     "stillgelegt": false
+    },
+    {
+     "name": "Kleiner Spieserlift",
+     "typ": "Schlepplift",
+     "stillgelegt": false
+    }
+   ],
+   "pisten_osm": {
+    "leicht": 2.0,
+    "mittel": 2.3
    },
    "bild": "karten/G1.webp",
    "modell": "modelle/G1.glb"
@@ -1604,17 +1556,17 @@
    "name": "Buronlifte",
    "ort": "Wertach",
    "werte": [
-    1417.0,
-    8.0,
-    4.0,
-    520.0,
-    2.5
+    1418.0,
+    7.7,
+    3.0,
+    528.0,
+    2.3
    ],
    "highlight": "Am Buron zieht der Große Schlepplift, einer der längsten Schlepplifte im Allgäu, über 1,6 km den Hang hinauf.",
    "lat": 47.60221,
    "lon": 10.45421,
-   "tal": 897,
-   "gipfel": 1417,
+   "tal": 890,
+   "gipfel": 1418,
    "gelaende": [
     874,
     1538
@@ -1646,17 +1598,17 @@
    "name": "Thaler Höhe",
    "ort": "Missen-Wilhams",
    "werte": [
-    1150.0,
+    1165.0,
     4.0,
     4.0,
-    210.0,
+    235.0,
     1.0
    ],
    "highlight": "Genossenschaftlicher Bürgerlift auf der Thaler Höhe, seit 1967 von Freiwilligen betrieben.",
    "lat": 47.58212,
    "lon": 10.11327,
-   "tal": 940,
-   "gipfel": 1150,
+   "tal": 930,
+   "gipfel": 1165,
    "gelaende": [
     910,
     1198
@@ -1697,17 +1649,17 @@
    "name": "Ofterschwanger Horn",
    "ort": "Ofterschwang",
    "werte": [
-    1406.0,
-    17.0,
+    1405.0,
+    16.5,
     7.0,
-    520.0,
-    3.5
+    525.0,
+    3.8
    ],
    "highlight": "Weltcup-Hang über Ofterschwang: Hier fuhren die besten Skirennläuferinnen der Welt, oben trifft man auf Gunzesried.",
    "lat": 47.5053,
    "lon": 10.22049,
-   "tal": 886,
-   "gipfel": 1406,
+   "tal": 880,
+   "gipfel": 1405,
    "gelaende": [
     770,
     1405
@@ -1764,17 +1716,17 @@
    "name": "Hahnenkamm",
    "ort": "Höfen",
    "werte": [
-    1880.0,
+    1900.0,
     16.0,
-    5.0,
-    960.0,
+    3.0,
+    1046.0,
     3.0
    ],
    "highlight": "Hausberg von Reutte direkt hinter der Grenze bei Füssen: Die Kabinenbahn führt in zwei Sektionen auf fast 1.900 m.",
    "lat": 47.47568,
    "lon": 10.66007,
-   "tal": 920,
-   "gipfel": 1880,
+   "tal": 854,
+   "gipfel": 1900,
    "gelaende": [
     854,
     1990
@@ -1806,17 +1758,17 @@
    "name": "Hochhäderich",
    "ort": "Hittisau",
    "werte": [
-    1500.0,
+    1600.0,
     10.5,
     5.0,
-    280.0,
+    350.0,
     1.5
    ],
    "highlight": "Auf der Grenze zwischen Allgäu und Bregenzerwald: schneesichere Hochfläche mit weitem Blick bis zum Bodensee.",
    "lat": 47.48471,
    "lon": 9.98805,
-   "tal": 1220,
-   "gipfel": 1500,
+   "tal": 1250,
+   "gipfel": 1600,
    "gelaende": [
     1104,
     1552
@@ -1872,19 +1824,19 @@
    "gruppe": "H",
    "gruppenname": "Grenzgebiete & Dorflifte",
    "name": "Sinswang",
-   "ort": "Weiler-Simmerberg",
+   "ort": "Oberstaufen",
    "werte": [
-    890.0,
+    885.0,
     1.0,
-    4.0,
-    80.0,
+    5.0,
+    85.0,
     0.5
    ],
    "highlight": "Kleiner Dorflift bei Oberstaufen mit Übungsliften und Raketenlift, ideal für die ersten Schwünge.",
    "lat": 47.5639,
    "lon": 10.00845,
-   "tal": 810,
-   "gipfel": 890,
+   "tal": 800,
+   "gipfel": 885,
    "gelaende": [
     774,
     932
@@ -1924,17 +1876,17 @@
    "name": "Stinesser",
    "ort": "Fischen",
    "werte": [
-    840.0,
+    891.0,
+    0.6,
     1.0,
-    3.0,
-    80.0,
+    130.0,
     0.6
    ],
    "highlight": "Familienlifte am Ortsrand von Fischen mit beleuchteter, beschneiter Piste für Abendskilauf.",
    "lat": 47.45574,
    "lon": 10.2665,
-   "tal": 760,
-   "gipfel": 840,
+   "tal": 761,
+   "gipfel": 891,
    "gelaende": [
     756,
     911
