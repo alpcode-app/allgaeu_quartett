@@ -1584,9 +1584,7 @@
     }
    ],
    "pisten_osm": {
-    "leicht": 0.1,
-    "mittel": 5.0,
-    "schwer": 0.5
+    "leicht": 5.6
    },
    "bild": "karten/G2.webp",
    "modell": "modelle/G2.glb"
