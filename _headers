@@ -1,0 +1,9 @@
+# Cloudflare Pages: Browser fragen bei jedem Aufruf kurz nach (ETag/304), damit neue Karten sofort sichtbar sind
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+/karten/*
+  Cache-Control: public, max-age=0, must-revalidate
+/bilder/*
+  Cache-Control: public, max-age=0, must-revalidate

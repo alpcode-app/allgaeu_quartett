@@ -101,7 +101,7 @@
     "mittel": 4.8,
     "schwer": 4.3
    },
-   "bild": "karten/A1.webp",
+   "bild": "karten/A1.webp?v=d2981185",
    "modell": "modelle/A1.glb"
   },
   {
@@ -219,7 +219,7 @@
     "mittel": 15.6,
     "schwer": 2.5
    },
-   "bild": "karten/A2.webp",
+   "bild": "karten/A2.webp?v=ec12208e",
    "modell": "modelle/A2.glb"
   },
   {
@@ -319,7 +319,7 @@
     "mittel": 3.4,
     "schwer": 0.6
    },
-   "bild": "karten/A3.webp",
+   "bild": "karten/A3.webp?v=cecf7358",
    "modell": "modelle/A3.glb"
   },
   {
@@ -377,7 +377,7 @@
     "mittel": 6.2,
     "schwer": 4.5
    },
-   "bild": "karten/A4.webp",
+   "bild": "karten/A4.webp?v=7505ec7b",
    "modell": "modelle/A4.glb"
   },
   {
@@ -453,7 +453,7 @@
     "mittel": 8.7,
     "schwer": 1.8
    },
-   "bild": "karten/B1.webp",
+   "bild": "karten/B1.webp?v=05aa73c9",
    "modell": "modelle/B1.glb"
   },
   {
@@ -535,7 +535,7 @@
     "mittel": 4.0,
     "schwer": 1.0
    },
-   "bild": "karten/B2.webp",
+   "bild": "karten/B2.webp?v=8e28c3c2",
    "modell": "modelle/B2.glb"
   },
   {
@@ -605,7 +605,7 @@
     "mittel": 4.8,
     "schwer": 1.8
    },
-   "bild": "karten/B3.webp",
+   "bild": "karten/B3.webp?v=964a687b",
    "modell": "modelle/B3.glb"
   },
   {
@@ -663,7 +663,7 @@
     "mittel": 5.4,
     "ohne Angabe": 0.8
    },
-   "bild": "karten/B4.webp",
+   "bild": "karten/B4.webp?v=b63ee96d",
    "modell": "modelle/B4.glb"
   },
   {
@@ -765,7 +765,7 @@
     "ohne Angabe": 0.0,
     "schwer": 3.6
    },
-   "bild": "karten/C1.webp",
+   "bild": "karten/C1.webp?v=4f83d7ec",
    "modell": "modelle/C1.glb"
   },
   {
@@ -883,7 +883,7 @@
     "mittel": 4.0,
     "schwer": 2.5
    },
-   "bild": "karten/C2.webp",
+   "bild": "karten/C2.webp?v=021a3fd8",
    "modell": "modelle/C2.glb"
   },
   {
@@ -921,7 +921,7 @@
    "pisten_osm": {
     "mittel": 4.7
    },
-   "bild": "karten/C3.webp",
+   "bild": "karten/C3.webp?v=546a7ab8",
    "modell": "modelle/C3.glb"
   },
   {
@@ -997,7 +997,7 @@
     "mittel": 6.1,
     "schwer": 0.5
    },
-   "bild": "karten/C4.webp",
+   "bild": "karten/C4.webp?v=d5ac5e92",
    "modell": "modelle/C4.glb"
   },
   {
@@ -1037,7 +1037,7 @@
     "leicht": 11.2,
     "mittel": 3.8
    },
-   "bild": "karten/D1.webp",
+   "bild": "karten/D1.webp?v=6ab6d1de",
    "modell": "modelle/D1.glb"
   },
   {
@@ -1101,7 +1101,7 @@
     "mittel": 19.9,
     "schwer": 2.2
    },
-   "bild": "karten/D2.webp",
+   "bild": "karten/D2.webp?v=42d722ad",
    "modell": "modelle/D2.glb"
   },
   {
@@ -1157,7 +1157,7 @@
    "pisten_osm": {
     "leicht": 7.7
    },
-   "bild": "karten/D3.webp",
+   "bild": "karten/D3.webp?v=92c8bd58",
    "modell": "modelle/D3.glb"
   },
   {
@@ -1201,7 +1201,7 @@
    "pisten_osm": {
     "leicht": 1.1
    },
-   "bild": "karten/D4.webp",
+   "bild": "karten/D4.webp?v=72b05cc6",
    "modell": "modelle/D4.glb"
   },
   {
@@ -1277,7 +1277,7 @@
     "mittel": 2.3,
     "schwer": 0.2
    },
-   "bild": "karten/E1.webp",
+   "bild": "karten/E1.webp?v=93909f7c",
    "modell": "modelle/E1.glb"
   },
   {
@@ -1321,7 +1321,7 @@
    "pisten_osm": {
     "leicht": 2.0
    },
-   "bild": "karten/E2.webp",
+   "bild": "karten/E2.webp?v=0274d9ab",
    "modell": "modelle/E2.glb"
   },
   {
@@ -1397,7 +1397,7 @@
     "mittel": 3.5,
     "schwer": 1.5
    },
-   "bild": "karten/E3.webp",
+   "bild": "karten/E3.webp?v=adce29c2",
    "modell": "modelle/E3.glb"
   },
   {
@@ -1466,7 +1466,7 @@
     "leicht": 1.7,
     "mittel": 4.4
    },
-   "bild": "karten/E4.webp",
+   "bild": "karten/E4.webp?v=30ce999a",
    "modell": "modelle/E4.glb"
   },
   {
@@ -1537,7 +1537,7 @@
     "mittel": 3.8,
     "schwer": 0.8
    },
-   "bild": "karten/F1.webp",
+   "bild": "karten/F1.webp?v=f3ed9d7b",
    "modell": "modelle/F1.glb"
   },
   {
@@ -1601,7 +1601,7 @@
     "mittel": 6.8,
     "schwer": 0.4
    },
-   "bild": "karten/F2.webp",
+   "bild": "karten/F2.webp?v=3469705f",
    "modell": "modelle/F2.glb"
   },
   {
@@ -1659,7 +1659,7 @@
     "leicht": 6.1,
     "mittel": 3.7
    },
-   "bild": "karten/F3.webp",
+   "bild": "karten/F3.webp?v=5ef5c3ed",
    "modell": "modelle/F3.glb"
   },
   {
@@ -1704,7 +1704,7 @@
     "leicht": 1.8,
     "mittel": 1.1
    },
-   "bild": "karten/F4.webp",
+   "bild": "karten/F4.webp?v=7f65953e",
    "modell": "modelle/F4.glb"
   },
   {
@@ -1749,7 +1749,7 @@
     "leicht": 2.0,
     "mittel": 2.3
    },
-   "bild": "karten/G1.webp",
+   "bild": "karten/G1.webp?v=2e915e8c",
    "modell": "modelle/G1.glb"
   },
   {
@@ -1793,7 +1793,7 @@
    "pisten_osm": {
     "leicht": 5.6
    },
-   "bild": "karten/G2.webp",
+   "bild": "karten/G2.webp?v=fef6b21f",
    "modell": "modelle/G2.glb"
   },
   {
@@ -1850,7 +1850,7 @@
     "leicht": 3.6,
     "mittel": 0.6
    },
-   "bild": "karten/G3.webp",
+   "bild": "karten/G3.webp?v=02f1ef82",
    "modell": "modelle/G3.glb"
   },
   {
@@ -1926,7 +1926,7 @@
     "mittel": 8.3,
     "schwer": 3.3
    },
-   "bild": "karten/G4.webp",
+   "bild": "karten/G4.webp?v=4bc47652",
    "modell": "modelle/G4.glb"
   },
   {
@@ -1972,7 +1972,7 @@
     "mittel": 7.0,
     "schwer": 0.4
    },
-   "bild": "karten/H1.webp",
+   "bild": "karten/H1.webp?v=c51893af",
    "modell": "modelle/H1.glb"
   },
   {
@@ -2049,7 +2049,7 @@
     "mittel": 6.0,
     "schwer": 2.0
    },
-   "bild": "karten/H2.webp",
+   "bild": "karten/H2.webp?v=99f9ea60",
    "modell": "modelle/H2.glb"
   },
   {
@@ -2105,7 +2105,7 @@
    "pisten_osm": {
     "leicht": 1.2
    },
-   "bild": "karten/H3.webp",
+   "bild": "karten/H3.webp?v=16a26aac",
    "modell": "modelle/H3.glb"
   },
   {
@@ -2180,7 +2180,7 @@
     "leicht": 2.2,
     "mittel": 0.5
    },
-   "bild": "karten/H4E.webp",
+   "bild": "karten/H4E.webp?v=c167151c",
    "modell": "modelle/H4E.glb"
   },
   {
@@ -2223,7 +2223,7 @@
     "leicht": 0.9,
     "mittel": 0.3
    },
-   "bild": "karten/H4.webp",
+   "bild": "karten/H4.webp?v=d284e98d",
    "modell": "modelle/H4.glb",
    "archiv": true,
    "ersetzt_durch": "H4E"
