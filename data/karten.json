@@ -19,11 +19,18 @@
   {
    "name": "Längste Abfahrt",
    "einheit": "km"
+  },
+  {
+   "name": "Tageskarte Erwachsene",
+   "kurz": "Tageskarte Erw.",
+   "einheit": "€",
+   "niedriger_gewinnt": true
   }
  ],
  "karten": [
   {
    "id": "A1",
+   "karte": "A1",
    "gruppe": "A",
    "gruppenname": "Oberstdorf",
    "name": "Nebelhorn",
@@ -33,7 +40,8 @@
     12.9,
     6.0,
     1396.0,
-    7.5
+    7.5,
+    72.9
    ],
    "highlight": "Höchstes Skigebiet im Allgäu: Die Nebelhornbahn fährt in drei Sektionen bis auf 2.224 m, mit Rundumblick über die Allgäuer Alpen.",
    "lat": 47.4133,
@@ -48,37 +56,44 @@
     {
      "name": "NTC Förderband",
      "typ": "Förderband",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Nebelhornbahn Sektion I",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Nebelhornbahn Sektion II",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Seealplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Nebelhornbahn Sektion III",
      "typ": "Seilbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Koblatbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Sonngehrenbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -91,6 +106,7 @@
   },
   {
    "id": "A2",
+   "karte": "A2",
    "gruppe": "A",
    "gruppenname": "Oberstdorf",
    "name": "Fellhorn / Kanzelwand",
@@ -98,9 +114,10 @@
    "werte": [
     1967.0,
     36.0,
-    12.0,
+    14.0,
     1047.0,
-    5.7
+    5.7,
+    72.9
    ],
    "highlight": "Grenzenlos Skifahren: Das Gebiet verbindet Oberstdorf mit dem Kleinwalsertal, auf Skiern geht es von Deutschland nach Österreich.",
    "lat": 47.34514,
@@ -115,72 +132,86 @@
     {
      "name": "Fellhornbahn II Lower",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Fellhornbahn II Upper",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Kanzelwandbahn",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Ideallift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Kesslerlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schwandlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Fellhorn-Gipfelbahn",
      "typ": "Seilbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Fellhornbahn I",
      "typ": "Seilbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Bierenwangbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Möserbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Scheidtobelbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "See-Eckbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Zweiländerbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Zwerenalpbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -193,6 +224,7 @@
   },
   {
    "id": "A3",
+   "karte": "A3",
    "gruppe": "A",
    "gruppenname": "Oberstdorf",
    "name": "Söllereck",
@@ -200,9 +232,10 @@
    "werte": [
     1450.0,
     14.0,
-    8.0,
+    9.0,
     630.0,
-    3.5
+    3.5,
+    58.5
    ],
    "highlight": "Familienberg direkt bei Oberstdorf mit sonnigen, breiten Hängen und Blick ins Oberstdorfer Tal.",
    "lat": 47.39013,
@@ -217,57 +250,68 @@
     {
      "name": "Förderband",
      "typ": "Förderband",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Förderband",
      "typ": "Förderband",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Söllereckbahn I",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Söllereckbahn II",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Höllwieslift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Ochsenhöflelift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schlepplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schlepplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schlepplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Wannenköpflelift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schrattenwangbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -280,6 +324,7 @@
   },
   {
    "id": "A4",
+   "karte": "A4",
    "gruppe": "A",
    "gruppenname": "Oberstdorf",
    "name": "Ifen",
@@ -289,7 +334,8 @@
     25.0,
     4.0,
     760.0,
-    5.0
+    6.7,
+    72.9
    ],
    "highlight": "Unter der markanten Felsmauer des Hohen Ifen liegen schneesichere Hänge am Rand des Gottesackerplateaus.",
    "lat": 47.35148,
@@ -304,22 +350,26 @@
     {
      "name": "Ifen I",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Ifen II",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Olympiabahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gaisbühllift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -332,6 +382,7 @@
   },
   {
    "id": "B1",
+   "karte": "B1",
    "gruppe": "B",
    "gruppenname": "Kleinwalsertal & Hörner",
    "name": "Walmendingerhorn",
@@ -341,7 +392,8 @@
     15.0,
     5.0,
     730.0,
-    4.0
+    4.2,
+    72.9
    ],
    "highlight": "Die Seilbahn fährt ab Mittelberg. Oben warten steile Hänge und Freeride-Klassiker über dem Kleinwalsertal.",
    "lat": 47.32252,
@@ -356,37 +408,44 @@
     {
      "name": "Förderband Schützabühl",
      "typ": "Förderband",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Mooslift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Walmendingerhornbahn",
      "typ": "Seilbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Seillift",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Doppelsessellift Walmendingerhorn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Muttelberg",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Jedermannlift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -399,6 +458,7 @@
   },
   {
    "id": "B2",
+   "karte": "B2",
    "gruppe": "B",
    "gruppenname": "Kleinwalsertal & Hörner",
    "name": "Heuberg",
@@ -408,7 +468,8 @@
     20.0,
     8.0,
     410.0,
-    2.0
+    4.0,
+    72.9
    ],
    "highlight": "Sonniger Hausberg zwischen Riezlern und Hirschegg mit gemütlichen Abfahrten, ideal für Einsteiger.",
    "lat": 47.33893,
@@ -423,42 +484,50 @@
     {
      "name": "Parsennbahn",
      "typ": "Kombibahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Heubergmuldenlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hubertuslift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schlösslellift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schöntallift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Ski-Kuli Parsenn",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Heubergbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Zafernabahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -471,6 +540,7 @@
   },
   {
    "id": "B3",
+   "karte": "B3",
    "gruppe": "B",
    "gruppenname": "Kleinwalsertal & Hörner",
    "name": "Hörnerbahn",
@@ -480,7 +550,8 @@
     17.0,
     5.0,
     771.0,
-    6.0
+    3.4,
+    57.5
    ],
    "highlight": "Panorama-Pisten auf den Allgäuer Hörnern hoch über Bolsterlang, mit weitem Blick ins Illertal.",
    "lat": 47.46246,
@@ -495,32 +566,38 @@
     {
      "name": "Hörnerbahn I",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hörnerbahn II",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Dorflift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Stuibeneckbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Weiherkopfbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hörnis Übungslift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     }
    ],
    "pisten_osm": {
@@ -533,6 +610,7 @@
   },
   {
    "id": "B4",
+   "karte": "B4",
    "gruppe": "B",
    "gruppenname": "Kleinwalsertal & Hörner",
    "name": "Grasgehren",
@@ -540,9 +618,10 @@
    "werte": [
     1655.0,
     11.0,
-    5.0,
+    4.0,
     217.0,
-    3.0
+    1.6,
+    44.0
    ],
    "highlight": "Am Riedbergpass, dem höchsten Straßenpass Deutschlands: ein Gebiet, das oft lange Schnee hat.",
    "lat": 47.44429,
@@ -557,22 +636,26 @@
     {
      "name": "Hörnle Lift (3)",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hörnle Lift (4)",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Uisar",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Bolgengratbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -585,6 +668,7 @@
   },
   {
    "id": "C1",
+   "karte": "C1",
    "gruppe": "C",
    "gruppenname": "Balderschwang & Nagelfluhkette",
    "name": "Balderschwang",
@@ -592,9 +676,10 @@
    "werte": [
     1500.0,
     41.0,
-    12.0,
+    11.0,
     500.0,
-    4.5
+    4.5,
+    49.0
    ],
    "highlight": "„Bayerisch Sibirien“: Balderschwang gilt als eines der schneereichsten Hochtäler Deutschlands.",
    "lat": 47.45343,
@@ -609,57 +694,68 @@
     {
      "name": "Angerlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gelbhansekopflift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gschwendlift I",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gschwendlift II",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Rauhbachlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schwarzenberglift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hochschelpenbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Riedbergerhornbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schelpenbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Höflealplift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schwabenhoflift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -674,6 +770,7 @@
   },
   {
    "id": "C2",
+   "karte": "C2",
    "gruppe": "C",
    "gruppenname": "Balderschwang & Nagelfluhkette",
    "name": "Imberg",
@@ -681,9 +778,10 @@
    "werte": [
     1338.0,
     17.6,
-    12.0,
+    11.0,
     479.0,
-    3.0
+    3.6,
+    55.0
    ],
    "highlight": "Die Imbergbahn führt von Steibis zu Pisten mit Fernblick über das Westallgäu bis zum Bodensee.",
    "lat": 47.51626,
@@ -698,72 +796,86 @@
     {
      "name": "Imbergbahn",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Babylift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Babylift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Bärenlochlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Fehrlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Fuchskarlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Förderband",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Nordlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schindelberglift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Fluhexpress",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Dreistarlift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hochbühllift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hohenegglift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Kirchhanglift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -776,6 +888,7 @@
   },
   {
    "id": "C3",
+   "karte": "C3",
    "gruppe": "C",
    "gruppenname": "Balderschwang & Nagelfluhkette",
    "name": "Hochgrat",
@@ -785,7 +898,8 @@
     0.0,
     1.0,
     852.0,
-    6.0
+    6.0,
+    44.0
    ],
    "highlight": "Die Hochgratbahn fährt bis knapp unter den höchsten Gipfel der Nagelfluhkette. Präpariert wird nicht: rund 15 km Skirouten für Könner.",
    "lat": 47.50053,
@@ -800,7 +914,8 @@
     {
      "name": "Hochgratbahn",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -811,6 +926,7 @@
   },
   {
    "id": "C4",
+   "karte": "C4",
    "gruppe": "C",
    "gruppenname": "Balderschwang & Nagelfluhkette",
    "name": "Hündle",
@@ -818,9 +934,10 @@
    "werte": [
     1170.0,
     18.0,
-    8.0,
+    6.0,
     425.0,
-    2.5
+    2.4,
+    52.0
    ],
    "highlight": "Familienfreundliches Gebiet bei Oberstaufen mit Kinderland und gemütlichen Hüttenabfahrten.",
    "lat": 47.54221,
@@ -835,37 +952,44 @@
     {
      "name": "Hündle Bahn",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gratlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hoher-Teufellift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Kinderteller",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Prodellift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schwandlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hochsiedel",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -878,6 +1002,7 @@
   },
   {
    "id": "D1",
+   "karte": "D1",
    "gruppe": "D",
    "gruppenname": "Oberallgäu & Ostallgäu",
    "name": "Buchenberg",
@@ -887,7 +1012,8 @@
     5.0,
     1.0,
     341.0,
-    2.0
+    2.6,
+    28.0
    ],
    "highlight": "Kleines Familienskigebiet bei Buching im Ostallgäu mit Sessellift und rund 2,5 km langer beleuchteter Rodelbahn.",
    "lat": 47.61014,
@@ -902,7 +1028,8 @@
     {
      "name": "Buchenbergbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -915,6 +1042,7 @@
   },
   {
    "id": "D2",
+   "karte": "D2",
    "gruppe": "D",
    "gruppenname": "Oberallgäu & Ostallgäu",
    "name": "Oberjoch",
@@ -924,7 +1052,8 @@
     32.0,
     5.0,
     429.0,
-    3.5
+    2.1,
+    55.0
    ],
    "highlight": "Hoch am Jochpass: Oberjoch zählt zu den höchstgelegenen Bergdörfern Deutschlands und ist sehr schneesicher.",
    "lat": 47.51167,
@@ -939,27 +1068,32 @@
     {
      "name": "Idealhanglift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Grenzwiesbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Iselerbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schwandenbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Wiedhagbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -972,6 +1106,7 @@
   },
   {
    "id": "D3",
+   "karte": "D3",
    "gruppe": "D",
    "gruppenname": "Oberallgäu & Ostallgäu",
    "name": "Adelharz-Breitenstein",
@@ -981,7 +1116,8 @@
     9.5,
     4.0,
     341.0,
-    2.0
+    1.8,
+    22.0
    ],
    "highlight": "Familienlifte am Fuß des Grünten bei Kranzegg: Adelharz- und Breitensteinlifte mit Blick ins Illertal.",
    "lat": 47.57951,
@@ -996,22 +1132,26 @@
     {
      "name": "Adelharz Skilift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Adelharz Übungslift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Breitensteinlift 1",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Breitensteinlift 2",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1022,6 +1162,7 @@
   },
   {
    "id": "D4",
+   "karte": "D4",
    "gruppe": "D",
    "gruppenname": "Oberallgäu & Ostallgäu",
    "name": "Ellegglifte",
@@ -1029,9 +1170,10 @@
    "werte": [
     999.0,
     1.1,
-    2.0,
+    1.0,
     62.0,
-    0.6
+    0.4,
+    15.0
    ],
    "highlight": "Kleines Familienskigebiet an der Ellegg bei Oy-Mittelberg mit leichten Hängen und Rodelhügel.",
    "lat": 47.63065,
@@ -1046,12 +1188,14 @@
     {
      "name": "Ellegg-Lift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Übungslift",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     }
    ],
    "pisten_osm": {
@@ -1062,6 +1206,7 @@
   },
   {
    "id": "E1",
+   "karte": "E1",
    "gruppe": "E",
    "gruppenname": "Ostallgäu & Westallgäu",
    "name": "Alpspitze",
@@ -1071,7 +1216,8 @@
     8.0,
     5.0,
     563.0,
-    4.0
+    3.2,
+    45.0
    ],
    "highlight": "Aussichtsreicher Hausberg von Nesselwang mit Kombibahn und Blick weit ins Alpenvorland.",
    "lat": 47.60796,
@@ -1086,37 +1232,44 @@
     {
      "name": "Förderband",
      "typ": "Förderband",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Alpspitz-Kombibahn I",
      "typ": "Kombibahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Alpspitz-Kombibahn II",
      "typ": "Kombibahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Babylift - Skischule",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Kronenlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Stellenbichllift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Familienlift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1129,6 +1282,7 @@
   },
   {
    "id": "E2",
+   "karte": "E2",
    "gruppe": "E",
    "gruppenname": "Ostallgäu & Westallgäu",
    "name": "Oberberg",
@@ -1136,9 +1290,10 @@
    "werte": [
     875.0,
     1.3,
-    3.0,
+    2.0,
     135.0,
-    0.5
+    0.6,
+    19.5
    ],
    "highlight": "Dorflifte am Oberberg bei Weiler im Westallgäu: kurze Wege, sanfte Hänge, ideal für Kinder.",
    "lat": 47.58045,
@@ -1153,12 +1308,14 @@
     {
      "name": "Oberberglift I",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Oberberglift II",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1169,6 +1326,7 @@
   },
   {
    "id": "E3",
+   "karte": "E3",
    "gruppe": "E",
    "gruppenname": "Ostallgäu & Westallgäu",
    "name": "Skizentrum Steinach",
@@ -1176,9 +1334,10 @@
    "werte": [
     1232.0,
     3.4,
-    5.0,
+    4.0,
     382.0,
-    1.5
+    2.1,
+    33.5
    ],
    "highlight": "Familienfreundliches Skizentrum am Ortsrand von Pfronten mit einer der längsten Flutlichtpisten im Allgäu.",
    "lat": 47.56078,
@@ -1193,37 +1352,44 @@
     {
      "name": "Förderband",
      "typ": "Förderband",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Familienlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Ideallift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Standardlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Seillift",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Wedellifte 1+2",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Scheiberlift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1236,6 +1402,7 @@
   },
   {
    "id": "E4",
+   "karte": "E4",
    "gruppe": "E",
    "gruppenname": "Ostallgäu & Westallgäu",
    "name": "Tegelberg",
@@ -1243,9 +1410,10 @@
    "werte": [
     1730.0,
     1.9,
-    5.0,
+    6.0,
     900.0,
-    4.2
+    4.2,
+    34.0
    ],
    "highlight": "Die Tegelbergbahn startet in Sichtweite von Schloss Neuschwanstein. Der Berg ist auch ein Hotspot für Gleitschirmflieger.",
    "lat": 47.56574,
@@ -1260,32 +1428,38 @@
     {
      "name": "Adlerlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Reithlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schlepplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Tegelbergbahn",
      "typ": "Seilbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Falkenlift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gamslift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1297,6 +1471,7 @@
   },
   {
    "id": "F1",
+   "karte": "F1",
    "gruppe": "F",
    "gruppenname": "Tannheimer Tal & Unterjoch",
    "name": "Neunerköpfle",
@@ -1306,7 +1481,8 @@
     8.5,
     6.0,
     710.0,
-    3.5
+    2.7,
+    54.0
    ],
    "highlight": "Hoch über Tannheim, im Tannheimer Tal, das sich als „schönstes Hochtal Europas“ bezeichnet.",
    "lat": 47.48978,
@@ -1321,32 +1497,38 @@
     {
      "name": "Gondelbahn Neunerköpfle",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gundlift I",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gundlift II",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Ressebichl",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schlepplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Doppelsessellift Neunerköpfle",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1360,6 +1542,7 @@
   },
   {
    "id": "F2",
+   "karte": "F2",
    "gruppe": "F",
    "gruppenname": "Tannheimer Tal & Unterjoch",
    "name": "Füssener Jöchle",
@@ -1367,9 +1550,10 @@
    "werte": [
     1821.0,
     9.0,
-    5.0,
+    4.0,
     671.0,
-    4.0
+    4.1,
+    54.0
    ],
    "highlight": "Gondel aus Grän zu breiten, sonnigen Pisten mit Blick auf die Tannheimer Berge.",
    "lat": 47.50813,
@@ -1384,27 +1568,32 @@
     {
      "name": "Füssener Jöchle",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schachenlift I",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schachenlift II",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Übungslift Märchenwiese",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Jochalpe",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1417,6 +1606,7 @@
   },
   {
    "id": "F3",
+   "karte": "F3",
    "gruppe": "F",
    "gruppenname": "Tannheimer Tal & Unterjoch",
    "name": "Schattwald-Zöblen",
@@ -1426,7 +1616,8 @@
     8.2,
     4.0,
     475.0,
-    1.5
+    1.9,
+    54.0
    ],
    "highlight": "Am Fuß von Wannenjoch und Rohnenspitze: ruhige Pisten am Talschluss des Tannheimer Tals.",
    "lat": 47.50486,
@@ -1441,22 +1632,26 @@
     {
      "name": "Stuibenlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Rohnenspitzbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Wannenjochbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Mühlhanglift",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1469,6 +1664,7 @@
   },
   {
    "id": "F4",
+   "karte": "F4",
    "gruppe": "F",
    "gruppenname": "Tannheimer Tal & Unterjoch",
    "name": "Sonnenhanglifte",
@@ -1476,9 +1672,10 @@
    "werte": [
     1167.0,
     2.0,
-    2.0,
+    1.0,
     115.0,
-    1.1
+    1.1,
+    20.0
    ],
    "highlight": "Kleines Familienskigebiet am sonnigen Südhang von Unterjoch – ideal für die ersten Schwünge.",
    "lat": 47.5371,
@@ -1493,12 +1690,14 @@
     {
      "name": "Sonnenhanglift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Seillift",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     }
    ],
    "pisten_osm": {
@@ -1510,6 +1709,7 @@
   },
   {
    "id": "G1",
+   "karte": "G1",
    "gruppe": "G",
    "gruppenname": "Weitere Allgäuer Gebiete",
    "name": "Spieserlifte",
@@ -1517,9 +1717,10 @@
    "werte": [
     1350.0,
     7.3,
-    3.0,
+    2.0,
     295.0,
-    2.5
+    1.6,
+    34.5
    ],
    "highlight": "Die Spieserlifte am Nordhang des Spiesers bei Unterjoch: ruhiges Bergdorf an der Grenze zu Tirol.",
    "lat": 47.53303,
@@ -1534,12 +1735,14 @@
     {
      "name": "Großer Spieserlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Kleiner Spieserlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1551,6 +1754,7 @@
   },
   {
    "id": "G2",
+   "karte": "G2",
    "gruppe": "G",
    "gruppenname": "Weitere Allgäuer Gebiete",
    "name": "Buronlifte",
@@ -1558,9 +1762,10 @@
    "werte": [
     1418.0,
     7.7,
-    3.0,
+    2.0,
     528.0,
-    2.3
+    2.3,
+    28.0
    ],
    "highlight": "Am Buron zieht der Große Schlepplift, einer der längsten Schlepplifte im Allgäu, über 1,6 km den Hang hinauf.",
    "lat": 47.60221,
@@ -1575,12 +1780,14 @@
     {
      "name": "Blässe-Lift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Buron 1",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1591,6 +1798,7 @@
   },
   {
    "id": "G3",
+   "karte": "G3",
    "gruppe": "G",
    "gruppenname": "Weitere Allgäuer Gebiete",
    "name": "Thaler Höhe",
@@ -1598,9 +1806,10 @@
    "werte": [
     1165.0,
     4.0,
-    4.0,
+    3.0,
     235.0,
-    1.0
+    1.5,
+    27.0
    ],
    "highlight": "Genossenschaftlicher Bürgerlift auf der Thaler Höhe, seit 1967 von Freiwilligen betrieben.",
    "lat": 47.58212,
@@ -1615,22 +1824,26 @@
     {
      "name": "Schlepplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schlepplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schlepplift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Seillift",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     }
    ],
    "pisten_osm": {
@@ -1642,6 +1855,7 @@
   },
   {
    "id": "G4",
+   "karte": "G4",
    "gruppe": "G",
    "gruppenname": "Weitere Allgäuer Gebiete",
    "name": "Ofterschwanger Horn",
@@ -1649,9 +1863,10 @@
    "werte": [
     1405.0,
     16.5,
-    7.0,
+    6.0,
     525.0,
-    3.8
+    4.3,
+    57.5
    ],
    "highlight": "Weltcup-Hang über Ofterschwang: Hier fuhren die besten Skirennläuferinnen der Welt, oben trifft man auf Gunzesried.",
    "lat": 47.5053,
@@ -1666,37 +1881,44 @@
     {
      "name": "Ossi-Reichert-Bahn Sektion 1",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Ossi-Reichert-Bahn Sektion 2",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Alpe Eck Lift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Kinderland Bergstation",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Übungslift Ofterschwang",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Gipfel 6er",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Weltcup-Express",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1709,6 +1931,7 @@
   },
   {
    "id": "H1",
+   "karte": "H1",
    "gruppe": "H",
    "gruppenname": "Grenzgebiete & Dorflifte",
    "name": "Hahnenkamm",
@@ -1716,9 +1939,10 @@
    "werte": [
     1900.0,
     16.0,
-    3.0,
+    2.0,
     1046.0,
-    3.0
+    4.3,
+    54.0
    ],
    "highlight": "Hausberg von Reutte direkt hinter der Grenze bei Füssen: Die Kabinenbahn führt in zwei Sektionen auf fast 1.900 m.",
    "lat": 47.47568,
@@ -1733,12 +1957,14 @@
     {
      "name": "Hahnenkammbahn Höfen",
      "typ": "Gondelbahn",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Höfener Almbahn",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1751,6 +1977,7 @@
   },
   {
    "id": "H2",
+   "karte": "H2",
    "gruppe": "H",
    "gruppenname": "Grenzgebiete & Dorflifte",
    "name": "Hochhäderich",
@@ -1760,7 +1987,8 @@
     10.5,
     5.0,
     350.0,
-    1.5
+    2.2,
+    50.0
    ],
    "highlight": "Auf der Grenze zwischen Allgäu und Bregenzerwald: schneesichere Hochfläche mit weitem Blick bis zum Bodensee.",
    "lat": 47.48471,
@@ -1775,37 +2003,44 @@
     {
      "name": "Förderband",
      "typ": "Förderband",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Förderband",
      "typ": "Förderband",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Hochhäderich I",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hochhäderich II",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Pfangerlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Schmidlift",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Hennenmoos",
      "typ": "Sessellift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1819,6 +2054,7 @@
   },
   {
    "id": "H3",
+   "karte": "H3",
    "gruppe": "H",
    "gruppenname": "Grenzgebiete & Dorflifte",
    "name": "Sinswang",
@@ -1826,9 +2062,10 @@
    "werte": [
     885.0,
     1.0,
-    5.0,
+    2.0,
     85.0,
-    0.5
+    0.6,
+    23.0
    ],
    "highlight": "Kleiner Dorflift bei Oberstaufen mit Übungsliften und Raketenlift, ideal für die ersten Schwünge.",
    "lat": 47.5639,
@@ -1843,22 +2080,26 @@
     {
      "name": "Skilift Sinswang",
      "typ": "Schlepplift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     },
     {
      "name": "Übungslift Sinswang",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Übungslift Sinswang",
      "typ": "Seillift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": false
     },
     {
      "name": "Raketenlift Sinswang",
      "typ": "Tellerlift",
-     "stillgelegt": false
+     "stillgelegt": false,
+     "zaehlt": true
     }
    ],
    "pisten_osm": {
@@ -1868,7 +2109,83 @@
    "modell": "modelle/H3.glb"
   },
   {
+   "id": "H4E",
+   "karte": "H4",
+   "gruppe": "H",
+   "gruppenname": "Grenzgebiete & Dorflifte",
+   "name": "Eschach",
+   "ort": "Buchenberg",
+   "werte": [
+    1100.0,
+    4.0,
+    4.0,
+    80.0,
+    0.6,
+    32.0
+   ],
+   "highlight": "Familienskigebiet Schwärzenlifte in Eschach bei Buchenberg, westlich von Kempten: vier Schlepplifte und ein Kinderland mit eigenen Übungsliften.",
+   "lat": 47.70818,
+   "lon": 10.19621,
+   "tal": 1020,
+   "gipfel": 1100,
+   "gelaende": [
+    956,
+    1131
+   ],
+   "lifte": [
+    {
+     "name": "Eschachlift I",
+     "typ": "Schlepplift",
+     "stillgelegt": false,
+     "zaehlt": true
+    },
+    {
+     "name": "Eschachlift II",
+     "typ": "Schlepplift",
+     "stillgelegt": false,
+     "zaehlt": true
+    },
+    {
+     "name": "Schwärzenlift I",
+     "typ": "Schlepplift",
+     "stillgelegt": false,
+     "zaehlt": true
+    },
+    {
+     "name": "Schwärzenlift II",
+     "typ": "Schlepplift",
+     "stillgelegt": false,
+     "zaehlt": true
+    },
+    {
+     "name": "Seillift I Kinderland 2",
+     "typ": "Tellerlift",
+     "stillgelegt": false,
+     "zaehlt": false
+    },
+    {
+     "name": "Seillift I Kinderland 3",
+     "typ": "Tellerlift",
+     "stillgelegt": false,
+     "zaehlt": false
+    },
+    {
+     "name": "Seillift II Kinderland 3",
+     "typ": "Tellerlift",
+     "stillgelegt": false,
+     "zaehlt": false
+    }
+   ],
+   "pisten_osm": {
+    "leicht": 2.2,
+    "mittel": 0.5
+   },
+   "bild": "karten/H4E.webp",
+   "modell": "modelle/H4E.glb"
+  },
+  {
    "id": "H4",
+   "karte": "H4",
    "gruppe": "H",
    "gruppenname": "Grenzgebiete & Dorflifte",
    "name": "Stinesser",
@@ -1907,7 +2224,10 @@
     "mittel": 0.3
    },
    "bild": "karten/H4.webp",
-   "modell": "modelle/H4.glb"
+   "modell": "modelle/H4.glb",
+   "archiv": true,
+   "ersetzt_durch": "H4E"
   }
- ]
+ ],
+ "edition": "Preis-Edition"
 }

@@ -17,9 +17,13 @@ function esc(s) {
 }
 
 function zahl(v, einheit) {
-  const t = Number.isInteger(v) ? String(v) : String(v).replace(".", ",");
+  const t = Number.isInteger(v) ? String(v) : (einheit === "€" ? v.toFixed(2) : String(v)).replace(".", ",");
   return einheit ? `${t} ${einheit}` : t;
 }
+
+// Karten des aktuellen Satzes (ohne Archivkarten älterer Auflagen, die nur per QR-Code erreichbar sind)
+const aktuell = (d) => d.karten.filter((k) => !k.archiv);
+const nummer = (k) => k.karte || k.id;
 
 // --- Übersicht --------------------------------------------------------------
 async function uebersicht() {
@@ -29,8 +33,8 @@ async function uebersicht() {
   function zeichne() {
     const q = suche.value.trim().toLowerCase();
     const gruppen = {};
-    for (const k of d.karten) {
-      if (q && !(`${k.name} ${k.ort} ${k.id}`.toLowerCase().includes(q))) continue;
+    for (const k of aktuell(d)) {
+      if (q && !(`${k.name} ${k.ort} ${nummer(k)} ${k.id}`.toLowerCase().includes(q))) continue;
       (gruppen[k.gruppe] ||= []).push(k);
     }
     liste.innerHTML = Object.entries(gruppen).map(([g, ks]) => `
@@ -105,20 +109,30 @@ async function wetter(k) {
 async function detail() {
   const d = await daten();
   const id = (new URLSearchParams(location.search).get("id") || location.hash.slice(1) || "A1").toUpperCase();
-  const idx = Math.max(0, d.karten.findIndex((k) => k.id === id));
-  const k = d.karten[idx];
+  const satz = aktuell(d);
+  const k = d.karten.find((x) => x.id === id) || satz[0];
+  // Archivkarte (z. B. Stinesser aus der ersten Auflage): Platz im Satz der Karte, die sie ersetzt
+  const idx = Math.max(0, satz.findIndex((x) => x.id === (k.archiv ? k.ersetzt_durch : k.id)));
   const farbe = FARBEN[k.gruppe];
   document.title = `${k.name} · Allgäu Quartett`;
 
   const werte = d.kategorien.map((kat, i) => {
-    const alle = d.karten.map((x) => x.werte[i]);
-    const max = Math.max(...alle);
-    const platz = 1 + alle.filter((v) => v > k.werte[i]).length;
-    return `<div class="wert ${k.werte[i] === max ? "best" : ""}">
-      <span class="n">${esc(kat.name)}</span><span class="v">${zahl(k.werte[i], kat.einheit)}</span>
-      <span class="balken"><span style="width:${Math.max(2, (100 * k.werte[i]) / max)}%;background:${farbe}"></span></span>
-      <span class="platz">Platz ${platz} von ${alle.length}</span></div>`;
+    if (k.werte[i] == null) return "";
+    const alle = satz.map((x) => x.werte[i]);
+    const max = Math.max(...alle), min = Math.min(...alle);
+    const v = k.werte[i];
+    const best = kat.niedriger_gewinnt ? v === min : v === max;
+    const breite = kat.niedriger_gewinnt ? (100 * min) / v : (100 * v) / max;
+    const platz = 1 + alle.filter((x) => (kat.niedriger_gewinnt ? x < v : x > v)).length;
+    const regel = kat.niedriger_gewinnt ? " · günstiger gewinnt" : "";
+    return `<div class="wert ${best && !k.archiv ? "best" : ""}">
+      <span class="n">${esc(kat.name)}</span><span class="v">${zahl(v, kat.einheit)}</span>
+      <span class="balken"><span style="width:${Math.max(2, breite)}%;background:${farbe}"></span></span>
+      <span class="platz">${k.archiv ? "Wert der ersten Auflage" : `Platz ${platz} von ${alle.length}${regel}`}</span></div>`;
   }).join("");
+  const ersatz = k.archiv && d.karten.find((x) => x.id === k.ersetzt_durch);
+  const archivHinweis = ersatz ? `<div class="box archiv"><p style="margin:0">Diese Karte stammt aus der ersten Auflage des Quartetts.
+    In der aktuellen Edition ist ${esc(nummer(k))} das Skigebiet <a href="karte.html?id=${ersatz.id}">${esc(ersatz.name)}</a>.</p></div>` : "";
 
   const summe = Object.values(k.pisten_osm).reduce((a, b) => a + b, 0);
   const pisten = summe ? `
@@ -129,18 +143,21 @@ async function detail() {
     <p class="klein" style="color:var(--leise);font-size:.82rem">Länge der in OpenStreetMap eingezeichneten Pistenlinien.</p>`
     : `<p>In OpenStreetMap sind hier keine Pisten eingezeichnet.</p>`;
 
+  const regelLifte = k.lifte.some((l) => "zaehlt" in l);
   const lifte = k.lifte.length ? `<ul class="lifte">${k.lifte.map((l) =>
-    `<li>${esc(l.name)} <span class="typ">· ${esc(l.typ)}${l.stillgelegt ? " · stillgelegt" : ""}</span></li>`).join("")}</ul>`
+    `<li>${esc(l.name)} <span class="typ">· ${esc(l.typ)}${l.stillgelegt ? " · stillgelegt" : ""}${regelLifte && !l.zaehlt && !l.stillgelegt ? " · zählt nicht" : ""}</span></li>`).join("")}</ul>
+    ${regelLifte ? `<p class="klein" style="color:var(--leise);font-size:.82rem;margin-bottom:0">Auf der Karte zählen nur Lifte für Erwachsene (Gondel-, Sessel-, Schlepp- und Tellerlifte), ohne Förderbänder, Seil- und Kinderlifte. Liste aus OpenStreetMap.</p>` : ""}`
     : "<p>Keine Lifte eingetragen.</p>";
 
-  const vor = d.karten[(idx + 1) % d.karten.length], zur = d.karten[(idx - 1 + d.karten.length) % d.karten.length];
+  const vor = satz[(idx + 1) % satz.length], zur = satz[(idx - 1 + satz.length) % satz.length];
   const such = encodeURIComponent(`${k.name} ${k.ort} Skigebiet`);
 
   document.getElementById("inhalt").innerHTML = `
     <div class="titel">
       <div><h1>${esc(k.name)}</h1><div class="ort">${esc(k.ort)} · Allgäuer Alpen</div></div>
-      <span class="abz" style="background:${farbe}">${k.id}</span>
+      <span class="abz" style="background:${farbe}">${esc(nummer(k))}</span>
     </div>
+    ${archivHinweis}
 
     <div class="modell">
       <model-viewer id="mv" src="${k.modell}" poster="karten/${k.id}_3d.webp" alt="3D-Gelände ${esc(k.name)}"
@@ -156,7 +173,7 @@ async function detail() {
       </div>
     </div>
 
-    <div class="box"><p class="highlight" style="margin:0">${esc(k.highlight)}</p></div>
+    ${k.highlight ? `<div class="box"><p class="highlight" style="margin:0">${esc(k.highlight)}</p></div>` : ""}
 
     <div class="raster2">
       <div class="box"><h2>Kartenwerte</h2>${werte}</div>
@@ -164,7 +181,7 @@ async function detail() {
     </div>
 
     <div class="raster2">
-      <div class="box"><h2>Lifte (${k.lifte.length})</h2>${lifte}</div>
+      <div class="box"><h2>Lifte (${regelLifte ? `${k.lifte.filter((l) => l.zaehlt).length} gezählt · ${k.lifte.length} gesamt` : k.lifte.length})</h2>${lifte}</div>
       <div class="box"><h2>Pisten nach Schwierigkeit</h2>${pisten}
         <h2 style="margin-top:16px">Höhenlage</h2>
         <p style="margin:0">Skigebiet ${k.tal}–${k.gipfel} m · Geländeausschnitt ${k.gelaende[0]}–${k.gelaende[1]} m</p>

@@ -117,6 +117,7 @@ model-viewer { width: 100%; height: 100%; --poster-color: transparent; }
   box-shadow: 0 8px 24px rgba(0,0,0,.35); cursor: zoom-in; }
 .kartenbild.gross { max-width: 560px; cursor: zoom-out; }
 .highlight { font-size: 1.05rem; }
+.box.archiv { border-color: var(--gold); }
 .highlight::before { content: "★ "; color: var(--gold); }
 .nav { display: flex; justify-content: space-between; gap: 10px; margin: 18px 0; }
 .nav a { text-decoration: none; font-weight: 700; padding: 10px 14px; border-radius: 12px; background: var(--karte);
