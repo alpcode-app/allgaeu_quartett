@@ -25,6 +25,14 @@ function zahl(v, einheit) {
 const aktuell = (d) => d.karten.filter((k) => !k.archiv);
 const nummer = (k) => k.karte || k.id;
 
+// Wie gut ist ein Wert im Kartensatz? Platz 1 = bester Wert (bei "niedriger gewinnt" der kleinste),
+// gleiche Werte teilen sich den Platz. Der Balken folgt dem Platz: Platz 1 = voll, letzter Platz = kurz.
+function bewertung(alle, v, niedrigerGewinnt) {
+  const besser = alle.filter((x) => (niedrigerGewinnt ? x < v : x > v)).length;
+  const platz = besser + 1;
+  return { platz, best: platz === 1, breite: (100 * (alle.length - platz + 1)) / alle.length };
+}
+
 // --- Übersicht --------------------------------------------------------------
 async function uebersicht() {
   const d = await daten();
@@ -119,17 +127,16 @@ async function detail() {
   const werte = d.kategorien.map((kat, i) => {
     if (k.werte[i] == null) return "";
     const alle = satz.map((x) => x.werte[i]);
-    const max = Math.max(...alle), min = Math.min(...alle);
     const v = k.werte[i];
-    const best = kat.niedriger_gewinnt ? v === min : v === max;
-    const breite = kat.niedriger_gewinnt ? (100 * min) / v : (100 * v) / max;
-    const platz = 1 + alle.filter((x) => (kat.niedriger_gewinnt ? x < v : x > v)).length;
+    const { platz, best, breite } = bewertung(alle, v, kat.niedriger_gewinnt);
     const regel = kat.niedriger_gewinnt ? " · günstiger gewinnt" : "";
-    return `<div class="wert ${best && !k.archiv ? "best" : ""}">
+    if (k.archiv) return `<div class="wert"><span class="n">${esc(kat.name)}</span><span class="v">${zahl(v, kat.einheit)}</span>
+      <span class="platz">Wert der ersten Auflage</span></div>`;
+    return `<div class="wert ${best ? "best" : ""}">
       <span class="n">${esc(kat.name)}</span><span class="v">${zahl(v, kat.einheit)}</span>
-      <span class="balken"><span style="width:${Math.max(2, breite)}%;background:${farbe}"></span></span>
-      <span class="platz">${k.archiv ? "Wert der ersten Auflage" : `Platz ${platz} von ${alle.length}${regel}`}</span></div>`;
-  }).join("");
+      <span class="balken" title="Platz ${platz} von ${alle.length}"><span style="width:${breite.toFixed(1)}%;background:${farbe}"></span></span>
+      <span class="platz">Platz ${platz} von ${alle.length}${regel}</span></div>`;
+  }).join("") + (k.archiv ? "" : `<p class="klein" style="color:var(--leise);font-size:.82rem;margin:4px 0 0">Balken = Platz im Vergleich aller ${satz.length} Karten: voll = bester Wert, kurz = schwächster.</p>`);
   const ersatz = k.archiv && d.karten.find((x) => x.id === k.ersetzt_durch);
   const archivHinweis = ersatz ? `<div class="box archiv"><p style="margin:0">Diese Karte stammt aus der ersten Auflage des Quartetts.
     In der aktuellen Edition ist ${esc(nummer(k))} das Skigebiet <a href="karte.html?id=${ersatz.id}">${esc(ersatz.name)}</a>.</p></div>` : "";
